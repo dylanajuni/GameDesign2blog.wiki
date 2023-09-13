@@ -3,10 +3,10 @@ Hello! My name is Dylan, and I am a sophomore majoring in Theatre and Drama. For
 ### Roles I Would Like
 I would be willing to take on any of the four roles if necessary, but there are some I think I would fit better than others.
 
-Designer: I would fit well as a designer I believe, as I am willing to come up with ideas and how to implement them. I believe I would work best by being able to bounce my ideas off of other people.
+## Designer: I would fit well as a designer I believe, as I am willing to come up with ideas and how to implement them. I believe I would work best by being able to bounce my ideas off of other people.
 
-Producer: I am willing to do administrative stuff like this, as I feel I can be organized, and I have done things like this before.
+## Producer: I am willing to do administrative stuff like this, as I feel I can be organized, and I have done things like this before.
 
-Programmer: I am not as experienced with programming. I did take classes in high school, but I have not picked it up much since then.
+## Programmer: I am not as experienced with programming. I did take classes in high school, but I have not picked it up much since then.
 
-Artist: This is the role I feel I would fit the least. I don't draw particularly well, so if I had this role, it would come down mostly to me looking for assets online.
+## Artist: This is the role I feel I would fit the least. I don't draw particularly well, so if I had this role, it would come down mostly to me looking for assets online.
